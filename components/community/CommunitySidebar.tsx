@@ -143,7 +143,7 @@ const CommunitySidebar = () => {
             <span>Share knowledge and resources</span>
           </div>
         </div>
-        <Link href="/community/guidelines" className="text-primary-600 hover:text-primary-700 dark:text-green-400 dark:hover:text-green-300 text-sm font-medium mt-3 block">
+        <Link href="/community" className="text-primary-600 hover:text-primary-700 dark:text-green-400 dark:hover:text-green-300 text-sm font-medium mt-3 block">
           Read Full Guidelines →
         </Link>
       </div>
