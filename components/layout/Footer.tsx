@@ -6,7 +6,6 @@ import { useTheme } from 'next-themes'
 import { useState, useEffect } from 'react'
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear()
   const { theme } = useTheme()
   const [mounted, setMounted] = useState(false)
 
@@ -32,7 +31,6 @@ const Footer = () => {
       { name: 'Forums', href: '/community' },
       { name: 'Discussions', href: '/community?tab=discussions' },
       { name: 'Contributors', href: '/community?tab=contributors' },
-      { name: 'Newsletter', href: '/newsletter' },
     ],
   }
 
@@ -110,18 +108,9 @@ const Footer = () => {
         <div className="border-t border-gray-800 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <p className="text-gray-400 text-sm">
-              © {currentYear} TechBlog. All rights reserved.
+              © 2024 TechBlog. All rights reserved.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link href="/privacy" className="text-gray-400 hover:text-white text-sm transition-colors duration-200">
-                Privacy Policy
-              </Link>
-              <Link href="/terms" className="text-gray-400 hover:text-white text-sm transition-colors duration-200">
-                Terms of Service
-              </Link>
-              <Link href="/contact" className="text-gray-400 hover:text-white text-sm transition-colors duration-200">
-                Contact
-              </Link>
             </div>
           </div>
         </div>

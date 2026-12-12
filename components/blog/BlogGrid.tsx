@@ -8,7 +8,7 @@ const BlogGrid = () => {
     return new Date(dateString).toLocaleDateString('en-US', {
       year: 'numeric',
       month: 'short',
-      day: 'numeric'
+      day: 'numeric', timeZone: 'UTC'
     })
   }
 
@@ -105,7 +105,7 @@ const BlogGrid = () => {
                 <div className="flex items-center space-x-4 text-sm text-gray-500 dark:text-green-400">
                   <div className="flex items-center space-x-1">
                     <Eye className="w-4 h-4" />
-                    <span>{blogPosts.find(post => post.featured)!.views.toLocaleString()}</span>
+                    <span>{blogPosts.find(post => post.featured)!.views.toLocaleString('en-US')}</span>
                   </div>
                   <div className="flex items-center space-x-1">
                     <Heart className="w-4 h-4" />
@@ -172,7 +172,7 @@ const BlogGrid = () => {
                   </div>
                   <div className="flex items-center space-x-1">
                     <Eye className="w-3 h-3" />
-                    <span>{post.views.toLocaleString()}</span>
+                    <span>{post.views.toLocaleString('en-US')}</span>
                   </div>
                   <div className="flex items-center space-x-1">
                     <Heart className="w-3 h-3" />

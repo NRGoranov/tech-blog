@@ -55,6 +55,9 @@ export default function RootLayout({
               <div className="absolute -bottom-8 left-20 w-80 h-80 bg-green-400/5 rounded-full mix-blend-screen filter blur-xl opacity-35 animate-float animation-delay-4000"></div>
             </div>
             
+            <p className="relative z-10 bg-gray-900 text-white text-center text-sm px-4 py-2">
+              Fictional demo by NRG. Authors, articles, ratings and audience figures are invented.
+            </p>
             <Header />
             <main className="flex-1 relative z-10">
               {children}

@@ -18,13 +18,14 @@ const CommunityTabs = () => {
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString)
-    const now = new Date()
+    // shortcut: fixed reference date so server and browser agree; the posts are invented anyway.
+    const now = new Date('2024-01-20T00:00:00Z')
     const diffInHours = Math.floor((now.getTime() - date.getTime()) / (1000 * 60 * 60))
     
     if (diffInHours < 1) return 'Just now'
     if (diffInHours < 24) return `${diffInHours}h ago`
     if (diffInHours < 168) return `${Math.floor(diffInHours / 24)}d ago`
-    return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+    return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
   }
 
   const getCategoryColor = (category: string) => {

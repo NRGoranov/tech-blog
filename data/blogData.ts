@@ -8,7 +8,7 @@ export const featuredPosts: BlogPost[] = [
     content: 'Full article content would go here...',
     author: {
       name: 'Sarah Chen',
-      avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
       bio: 'Senior AI Research Engineer with 8+ years in machine learning and software development.'
     },
     category: 'ai',
@@ -187,7 +187,7 @@ export const tutorials: Tutorial[] = [
     ],
     author: {
       name: 'Maria Garcia',
-      avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
       expertise: 'Senior React Developer and Technical Writer'
     },
     publishedAt: '2024-01-13',
@@ -267,7 +267,7 @@ export const communityPosts: CommunityPost[] = [
     content: 'I built a tool that uses AI to automatically review code and suggest improvements. Here\'s how it works...',
     author: {
       name: 'Sarah Kim',
-      avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
       role: 'Contributor'
     },
     category: 'showcase',

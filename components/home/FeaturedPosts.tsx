@@ -8,7 +8,7 @@ const FeaturedPosts = () => {
     return new Date(dateString).toLocaleDateString('en-US', {
       year: 'numeric',
       month: 'long',
-      day: 'numeric'
+      day: 'numeric', timeZone: 'UTC'
     })
   }
 
@@ -91,7 +91,7 @@ const FeaturedPosts = () => {
                   <div className="flex items-center space-x-4 text-sm text-gray-500">
                     <div className="flex items-center space-x-1">
                       <Eye className="w-4 h-4" />
-                      <span>{featuredPosts[0].views.toLocaleString()}</span>
+                      <span>{featuredPosts[0].views.toLocaleString('en-US')}</span>
                     </div>
                     <div className="flex items-center space-x-1">
                       <Heart className="w-4 h-4" />
@@ -146,7 +146,7 @@ const FeaturedPosts = () => {
                     <div className="flex items-center space-x-3">
                       <div className="flex items-center space-x-1">
                         <Eye className="w-3 h-3" />
-                        <span>{post.views.toLocaleString()}</span>
+                        <span>{post.views.toLocaleString('en-US')}</span>
                       </div>
                       <div className="flex items-center space-x-1">
                         <Heart className="w-3 h-3" />
