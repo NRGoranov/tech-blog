@@ -31,10 +31,10 @@ const CommunitySidebar = () => {
       <div className="card p-6">
         <h3 className="font-semibold text-gray-900 dark:text-green-300 mb-4">Quick Actions</h3>
         <div className="space-y-3">
-          <Link href="/community/new" className="w-full btn-primary text-center block">
+          <Link href="/community" className="w-full btn-primary text-center block">
             Start Discussion
           </Link>
-          <Link href="/community/ask" className="w-full btn-secondary text-center block">
+          <Link href="/community" className="w-full btn-secondary text-center block">
             Ask Question
           </Link>
         </div>
